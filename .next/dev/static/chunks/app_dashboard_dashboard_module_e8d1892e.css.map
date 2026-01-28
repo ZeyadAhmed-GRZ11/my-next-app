@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Teba/OneDrive/Desktop/Next.Js/my-app/app/dashboard/dashboard.module.css"],"sourcesContent":[".page {\r\n  min-height: 100vh;\r\n  background: #f3f4f6;\r\n}\r\n\r\n/* Navbar */\r\n.navbar {\r\n  background: #111827;\r\n  color: white;\r\n  padding: 16px 24px;\r\n  font-size: 18px;\r\n}\r\n\r\n/* محتوى الصفحة */\r\n.content {\r\n  padding: 24px;\r\n}\r\n\r\n/* كروت */\r\n.card {\r\n  background: white;\r\n  padding: 20px;\r\n  border-radius: 10px;\r\n  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);\r\n  max-width: 500px;\r\n}\r\n"],"names":[],"mappings":"AAAA;;;;;AAMA;;;;;;;AAQA;;;;AAKA"}}]
+}

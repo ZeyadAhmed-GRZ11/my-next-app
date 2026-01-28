@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Teba/OneDrive/Desktop/Next.Js/my-app/app/logout/page.js"],"sourcesContent":["\"use client\";\r\n\r\nimport { useEffect } from \"react\";\r\nimport { useRouter } from \"next/navigation\";\r\n\r\nexport default function Logout() {\r\n  const router = useRouter();\r\n\r\n  useEffect(() => {\r\n    localStorage.removeItem(\"token\");\r\n    router.push(\"/\");\r\n  }, []);\r\n\r\n  return null;\r\n}\r\n"],"names":[],"mappings":";;;;AAEA;AACA;;AAHA;;;AAKe,SAAS;;IACtB,MAAM,SAAS,IAAA,kJAAS;IAExB,IAAA,0KAAS;4BAAC;YACR,aAAa,UAAU,CAAC;YACxB,OAAO,IAAI,CAAC;QACd;2BAAG,EAAE;IAEL,OAAO;AACT;GATwB;;QACP,kJAAS;;;KADF"}},
+    {"offset": {"line": 39, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Teba/OneDrive/Desktop/Next.Js/my-app/node_modules/next/navigation.js"],"sourcesContent":["module.exports = require('./dist/client/components/navigation')\n"],"names":[],"mappings":"AAAA,OAAO,OAAO","ignoreList":[0]}}]
+}
